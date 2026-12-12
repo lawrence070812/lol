@@ -1,0 +1,8 @@
+{
+  "version": "7.0.14",
+  "package_url": "https://github.com/lawrence070812/server/releases/download/v7.0.14/minecraft-player-tool-windows-v7.0.14.zip",
+  "sha256": "db1c1f4e3a5c5dd022fb3ccff5ff36880a2097aa5810ec4a42b3b7ba01422788",
+  "size": 11439478,
+  "notes": "修復刪除帳號沒反應；GitHub 無密碼發布版，RCON 密碼只保存在使用者本機設定",
+  "released_at": "2026-12-12"
+}
